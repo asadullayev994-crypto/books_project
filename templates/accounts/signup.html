@@ -1,0 +1,13 @@
+<h2>Ro'yxatdan o'tish</h2>
+
+{% if messages %}
+  {% for message in messages %}
+    <div style="padding: 10px; margin-bottom: 10px; border: 1px solid #ccc;">{{ message }}</div>
+  {% endfor %}
+{% endif %}
+
+<form method="POST">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Ro'yxatdan o'tish</button>
+</form>
